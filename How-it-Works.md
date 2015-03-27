@@ -37,10 +37,13 @@ osmosis
 ```
 
 **Advanced example**
+Send a POST request to `example.com/results` with `query` and `page` parameters. Follow each result link (`a.result`).
 
 ```javascript
+var query = "cars";
+
 osmosis
-.post('example.com/results', { page: 1 })
+.post('example.com/results', { query: query, page: 1 })
 
 // this request has high priority
 .follow('a.result', {
@@ -48,7 +51,9 @@ osmosis
         var page = context.get('select.pages option:selected').content();
         
         // this request has low priority
-        this.request('post', 'example.com/results', { page: page+1 }, next);
+        this.request('post', 'example.com/results', { query: query, page: page+1 }, next);
     }
 })
 ```
+
+**in the `next` callback function**
