@@ -47,8 +47,8 @@ osmosis
 
 // this request has high priority
 .follow('a.result', {
-    next: function(context, data, next) {
-        var page = context.get('select.pages option:selected').content();
+    next: function(resultsPage, data, next) {
+        var page = resultsPage.get('select.pages option:selected').content();
         
         // this request has low priority
         this.request('post', 'example.com/results', { query: query, page: page+1 }, next);
@@ -56,4 +56,4 @@ osmosis
 })
 ```
 
-**in the `next` callback function**
+Note that in this example `next` option provides callback function rather than a CSS selector. The first thing that the function does is search the `resultsPage` context for a `<select>` element. The currently select `<option>` tells us what page we're currently on (this could be done through a global `page` variable, but like this for the sake of the example).
