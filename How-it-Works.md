@@ -23,7 +23,7 @@ osmosis
 
 ####New context
 
-Some commands on the command chain select new elements or request new documents. These commands will pass a new context(s) down the chain. For example `osmosis.find` will pass found elements to the next command.
+Some commands select new elements or request new documents. These commands will pass a new context down the chain. For example `osmosis.find` will pass found elements to the next command.
 
 ####Multiple contexts
 
