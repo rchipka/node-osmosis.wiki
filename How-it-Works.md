@@ -63,7 +63,7 @@ osmosis
 
 Note that in this example `next` option provides callback function rather than a CSS selector. The first thing that the function does is search the `resultsPage` context for a `<select>` element. The currently selected `<option>` tells us what page we're on. We then send a POST request for the next page.
 
-Also, note that instead of a callback function for `this.request`, we simply pass the `next` function that`s already provided. This is equivalent to:
+Also, note that instead of creating a callback function for the 3rd argument of `this.request`, we simply pass the `next` function that's already provided. This is equivalent to:
 
 ```javascript
 ...
