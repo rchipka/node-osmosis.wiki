@@ -37,7 +37,7 @@ Other commands, such as `log` and `set` do passive operations. They simply forwa
 
 ##The first command
 
-The first commands usually issued are `config`, `get`, `post`, or `parse`.
+The first command is either `config`, `get`, `post`, or `parse`.
 
 Use `config` to configure global options
 
