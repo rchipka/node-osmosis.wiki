@@ -42,7 +42,15 @@ The first commands usually issued are `config`, `get`, `post`, or `parse`.
 Use `config` to configure global options
 
 ```javascript
-osmosis.config({http:{concurrency:3}});
+// set a single value
+osmosis.config('concurrency', 3);
+
+// set a multiple values
+osmosis.config({
+    tries: 3,
+    timeout: 30 *1000,
+    proxy: 'http://localhost:1080',
+});
 ```
 
 Use `parse` to parse an HTML or XML string
