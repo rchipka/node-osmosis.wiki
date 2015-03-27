@@ -22,6 +22,8 @@ osmosis.get('http://google.com/search?q=parser', { page: 4 }, { proxy: 'http://l
 
 # HTTP Requests
 
+## Request Ordering
+
 HTTP requests are automatically deferred by Osmosis' internal request queue. Requests that occur further down the command chain will be loaded first. The last-in first-out nature of the built-in request queue ensures that data is collected as quickly and efficiently as possible.
 
 For example, Osmosis will follow all of the result links on a search result page before continuing on to the next search result page.
