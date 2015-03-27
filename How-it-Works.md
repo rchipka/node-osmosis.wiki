@@ -32,6 +32,7 @@ Request `example.com/results`, follow each `a.result` link, then continue to the
 ```javascript
 osmosis
 .get('example.com/results')
+// follow has high priority, next has low priority
 .follow('a.result', { next: 'a.nextPage' })
 ```
 
