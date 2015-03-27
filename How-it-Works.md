@@ -27,7 +27,7 @@ Some commands select new elements or request new documents. These commands will 
 
 ####Multiple contexts
 
-A command can have more than one content (i.e. element) for the next command to process. Rather than pass an array of elements to the next command, it simply calls the command once for each element.
+A command can have more than one context (i.e. element) for the next command to process. Rather than pass an array of elements to the next command, it simply calls the command once for each element.
 
 ####Same context
 
