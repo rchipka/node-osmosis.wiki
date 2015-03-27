@@ -1,6 +1,6 @@
 # The command chain
 
-The first commands usually issued are config()
+The first commands usually issued are `config`, `get`, `post`, or `parse`. `config`
 
 # HTTP Requests
 
