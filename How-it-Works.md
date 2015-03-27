@@ -22,4 +22,32 @@ osmosis.get('http://google.com/search?q=parser', { page: 4 }, { proxy: 'http://l
 
 # HTTP Requests
 
-HTTP requests are automatically deferred by Osmosis' internal request queue. Requests that occur further down the command chain will be loaded first. The last-in first-out nature of the built-in request queue ensures that data is collected as quickly and efficiently as possible. For example, Osmosis will follow all of the result links on a search result page before continuing on to the next search result page.
+HTTP requests are automatically deferred by Osmosis' internal request queue. Requests that occur further down the command chain will be loaded first. The last-in first-out nature of the built-in request queue ensures that data is collected as quickly and efficiently as possible.
+
+For example, Osmosis will follow all of the result links on a search result page before continuing on to the next search result page.
+
+Simple example:
+
+```javascript
+osmosis
+.get('example.com/results/page1')
+.find('a.result', { next: function(context, data, next) {
+
+```
+
+Advanced example
+
+```javascript
+osmosis
+.post('example.com/results', { page: 1 })
+
+// this request has high priority
+.follow('a.result', {
+    next: function(context, data, next) {
+        var page = context.get('select.pages option:selected').content();
+        
+        // this request has low priority
+        this.request('post', 'example.com/results', { page: page+1}, next);
+    }
+})
+```
