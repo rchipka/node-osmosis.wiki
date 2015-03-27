@@ -33,7 +33,7 @@ A command can have more than one context (i.e. element) for the next command to 
 
 Other commands, such as `log` and `set` do passive operations. They simply forward the current context.
 
-## The first command
+##The first command
 
 The first commands usually issued are `config`, `get`, `post`, or `parse`.
 
@@ -57,11 +57,11 @@ osmosis.get('http://google.com/search?q=parser', { page: 4 }, { proxy: 'http://l
 
 After `get`, `post`, or `parse` has been called, it will pass the new context down the chain.
 
-## Find some elements
+##Find some elements
 
 `osmosis.find` will find elements based on a CSS or XPath selector and pass them down the chain.
 
-####Example
+#####Example
 Find each `<div class="result">`
 
 ```javascript
@@ -70,9 +70,21 @@ osmosis
 .find('div.result')
 ```
 
-## Follow a link
+##Follow a link
 
-## Set values
+##Set values
+
+##Do anything
+
+`osmosis.then` gives you all the power of an osmosis command. To use it, just give it a callback function with 3 arguments: context, data, next. Context is the current context at that point in the command chain. If the previous command was `get`, `post`, `follow`, or `parse` then the context will be a Document. If the previous command was `find` then the current context will be one of the Elements that was found.
+
+##Logging
+
+Osmosis has 3 different logging commands: `log`, `error`, and `debug`. Each of these takes a callback function with just one argument: the message being logged. 
+
+####osmosis.log
+
+
 
 # HTTP Requests
 
