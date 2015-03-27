@@ -28,10 +28,6 @@ Calls `callback` with the context of the current element.
 
 Get data stored via `set`
 
-####.done(callback)
-
-Calls `callback` when parsing has completely finished
-
 ####.log(callback(msg))
 
 Call `callback` when any log messages are received
@@ -43,3 +39,7 @@ Call `callback` when any error messages are received
 ####.debug(callback(msg))
 
 Call `callback` when any debug messages are received
+
+####.done(callback)
+
+Calls `callback` when parsing has completely finished
