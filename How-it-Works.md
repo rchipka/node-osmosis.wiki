@@ -21,15 +21,17 @@ osmosis
 .command3() // new instance doesn't receive context or data
 ```
 
-####New context
+####3 ways to pass context
+
+#####New context
 
 Some commands select new elements or request new documents. These commands will pass a new context down the chain. For example `osmosis.find` will pass found elements to the next command.
 
-####Multiple contexts
+#####Multiple contexts
 
 A command can have more than one context (i.e. element) for the next command to process. Rather than pass an array of elements to the next command, it simply calls the command once for each element.
 
-####Same context
+#####Same context
 
 Other commands, such as `log` and `set` do passive operations. They simply forward the current context.
 
