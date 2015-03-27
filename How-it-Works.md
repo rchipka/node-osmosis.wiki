@@ -30,7 +30,7 @@ Instead of using timing functions to throttle or delay low-priority HTTP request
 
 ###Example
 
-For example, Osmosis will follow all of the result links on a search result page before continuing on to the next search result page.
+For example, Osmosis will follow all of the result links on a search result page before continuing on to the next page.
 
 **Simple example:**
 Request `example.com/results`, follow each `a.result` link, then continue to the next page via `a.nextPage` and repeat.
