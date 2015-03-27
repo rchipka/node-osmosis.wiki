@@ -1,5 +1,9 @@
 # The command chain
 
+Osmosis works by passing a context object and a data object down a command chain. The context object is an XML/HTML [Document](https://github.com/polotek/libxmljs/wiki/Document) or [Element](https://github.com/polotek/libxmljs/wiki/Element). The data object starts out empty. Values for the data object can be set at any point in the command chain.
+
+## The first command
+
 The first commands usually issued are `config`, `get`, `post`, or `parse`.
 
 Use `config` to configure global options
@@ -19,6 +23,8 @@ Use `get` or `post` to send an HTTP Request
 ```javascript
 osmosis.get('http://google.com/search?q=parser', { page: 4 }, { proxy: 'http://localhost:1080' });
 ```
+
+After `get`, `post`, or `parse` has been called, it will pass that context down the chain.
 
 # HTTP Requests
 
