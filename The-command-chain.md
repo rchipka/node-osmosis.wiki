@@ -63,19 +63,6 @@ Use `get` or `post` to send an HTTP Request
 osmosis.get('http://google.com/search?q=parser', { page: 4 }, { proxy: 'http://localhost:1080' });
 ```
 
-##Find some elements
-
-`osmosis.find` will find elements based on a CSS or XPath selector and pass them down the chain.
-
-#####Example
-Find each `<div class="result">`
-
-```javascript
-osmosis
-...
-.find('div.result')
-```
-
 ##Follow a link
 
 ##Set values
