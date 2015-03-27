@@ -1,6 +1,13 @@
 # The command chain
 
-Osmosis works by passing a context object and a data object down a command chain. The context object is an XML/HTML [Document](https://github.com/polotek/libxmljs/wiki/Document) or [Element](https://github.com/polotek/libxmljs/wiki/Element). The data object is just a regular object that starts out empty.
+Osmosis works by passing a context object and a data object down a command chain.
+
+**context**
+The context object is an XML/HTML [Document](https://github.com/polotek/libxmljs/wiki/Document) or [Element]
+(https://github.com/polotek/libxmljs/wiki/Element).
+
+**data**
+The data object is just a regular object that starts out empty.
 
 **The basic idea:**
 
