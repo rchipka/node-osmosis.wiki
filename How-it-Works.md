@@ -46,16 +46,17 @@ osmosis
 Send a POST request to `example.com/results` with `query` and `page` parameters. Follow each result link (`a.result`).
 
 ```javascript
+var url = "example.com/results";
 var query = "cars";
 
 osmosis
-.post('example.com/results', { query: query, page: 1 })
+.post(url, { query: query, page: 1 })
 
 // this follow request has high priority
 .follow('a.result', {
     next: function(resultsPage, data, next) {
         var page = resultsPage.get('select.pages option:selected').content();
-        this.request('post', 'example.com/results', { query: query, page: page+1 }, next);
+        this.request('post', url, { query: query, page: page+1 }, next);
         // this request has low priority
     }
 })
