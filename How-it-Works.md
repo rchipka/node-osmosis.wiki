@@ -21,7 +21,7 @@ osmosis
 .command3() // new instance doesn't receive context or data
 ```
 
-####3 ways to pass context
+####Contexts that might be passed
 
 #####New context
 
