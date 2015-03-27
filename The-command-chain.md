@@ -1,5 +1,3 @@
-# The command chain
-
 Osmosis works by passing a context object and a data object down a command chain.
 
 #####[context]
