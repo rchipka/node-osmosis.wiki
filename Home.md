@@ -1,1 +1,1 @@
-Welcome to the node-osmosis wiki!
+#Command reference
