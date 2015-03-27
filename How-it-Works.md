@@ -42,7 +42,7 @@ osmosis
 // follow has high priority, next has low priority
 ```
 
-**Advanced example**
+**Advanced example:**
 Send a POST request to `example.com/results` with `query` and `page` parameters. Follow each result link (`a.result`).
 
 ```javascript
