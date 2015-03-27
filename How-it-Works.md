@@ -2,6 +2,8 @@
 
 Osmosis works by passing a context object and a data object down a command chain. The context object is an XML/HTML [Document](https://github.com/polotek/libxmljs/wiki/Document) or [Element](https://github.com/polotek/libxmljs/wiki/Element). The data object is just a regular object that starts out empty.
 
+**The basic idea:**
+
 ```javascript
 osmosis
 .command1() // passes a context to command2
@@ -11,6 +13,12 @@ osmosis
 osmosis
 .command3() // new instance doesn't receive context or data
 ```
+
+Some commands on the command chain select new elements or request new documents. These commands will pass a new context(s) down the chain. For example `osmosis.find` will pass found elements to the next command.
+
+A command can have more than one content (i.e. element) for the next command to process. Rather than pass an array of elements to the next command, it simply calls the command once for each element.
+
+Other commands, such as `log` and `set` do passive operations. They simply forward the current context.
 
 ## The first command
 
