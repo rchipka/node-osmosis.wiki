@@ -1,4 +1,4 @@
-###Command reference
+##Command reference
 
 ####.parse(string)
 
