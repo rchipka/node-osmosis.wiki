@@ -26,16 +26,16 @@ HTTP requests are automatically deferred by Osmosis' internal request queue. Req
 
 For example, Osmosis will follow all of the result links on a search result page before continuing on to the next search result page.
 
-Simple example:
+**Simple example:**
+Request `example.com/results`, follow each `a.result` link, then continue to the next page via `a.nextPage` and repeat.
 
 ```javascript
 osmosis
-.get('example.com/results/page1')
-.find('a.result', { next: function(context, data, next) {
-
+.get('example.com/results')
+.follow('a.result', { next: 'a.nextPage' })
 ```
 
-Advanced example
+**Advanced example**
 
 ```javascript
 osmosis
@@ -47,7 +47,7 @@ osmosis
         var page = context.get('select.pages option:selected').content();
         
         // this request has low priority
-        this.request('post', 'example.com/results', { page: page+1}, next);
+        this.request('post', 'example.com/results', { page: page+1 }, next);
     }
 })
 ```
