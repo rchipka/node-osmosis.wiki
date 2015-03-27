@@ -48,7 +48,7 @@ osmosis.config('concurrency', 3);
 // set a multiple values
 osmosis.config({
     tries: 3,
-    timeout: 30 *1000,
+    timeout: 30 * 1000,
     proxy: 'http://localhost:1080',
 });
 ```
@@ -64,8 +64,6 @@ Use `get` or `post` to send an HTTP Request
 ```javascript
 osmosis.get('http://google.com/search?q=parser', { page: 4 }, { proxy: 'http://localhost:1080' });
 ```
-
-After `get`, `post`, or `parse` has been called, it will pass the new context down the chain.
 
 ##Find some elements
 
