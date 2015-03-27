@@ -4,24 +4,9 @@
 
 Parse an HTML or XML string
 
-####.[post|get](url, [data], [opts])
+####.\[post|get\](url, [data], [http_opts])
 
 HTTP request. Relative URLs are accepted.
-
-#####opts
-
-- next: selector
-
-    Continue to the next page from the URL found in `selector`.
-    
-- next: callback(context, data, next)
-
-    Alternatively, a callback function can provide the next page
-    by calling next(context, [data]);
-    
-- stop: callback
-
-    If callback returns true, `next` will stop.
 
 ####.find(selector, [opts])
 
