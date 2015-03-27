@@ -1,6 +1,12 @@
 # The command chain
 
-The first commands usually issued are `config`, `get`, `post`, or `parse`. `config`
+The first commands usually issued are `config`, `get`, `post`, or `parse`.
+
+Use `config` to configure global options
+
+```javascript
+osmosis.config({http:{concurrency:3}});
+```
 
 # HTTP Requests
 
