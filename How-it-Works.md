@@ -51,7 +51,7 @@ var query = "cars";
 osmosis
 .post('example.com/results', { query: query, page: 1 })
 
-// this request has high priority
+// this follow request has high priority
 .follow('a.result', {
     next: function(resultsPage, data, next) {
         var page = resultsPage.get('select.pages option:selected').content();
