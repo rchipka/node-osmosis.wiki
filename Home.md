@@ -35,7 +35,7 @@
 >
 >####command
 >
->_command_ (Osmosis) - An osmosis instance, usually `.get` or `.post`
+>_command_ (optional) - An osmosis instance, usually `.get` or `.post`
 >
 >####param:
 >_param_ (String) - A selector string for the element with the next page URL.
