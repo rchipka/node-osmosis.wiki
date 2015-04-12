@@ -15,6 +15,11 @@
 >_url_ - A string containing a URL, which can be relative to the current context.
 >
 >_data_ (optional) - An object containing GET query string data or POST request data.
+>
+>_opts_ (optional) - An object containing HTTP request options.
+>
+>_callback_ (optional) - A function called after making the request.
+> - args
 
 ####.find(selector, ['.nextPage' or nextPage()])
 
