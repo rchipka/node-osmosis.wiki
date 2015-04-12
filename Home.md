@@ -29,7 +29,7 @@
 
 >Follow URLs found within the element text or `attr`
 
-###.page / .paginate( page , [limit] )
+###.page / .paginate( page , [param], [limit] )
 
 >Paginate the previous command.
 >
@@ -39,12 +39,7 @@
 >_page_ (String) - A selector string for an element with the current page number.
 > The element must be within a `<form>` and must have a `name` attribute.
 >
->_page_ (Object) - An object containing information about the next page.
->
-> ```javascript
-> {
-> }
-> ```
+>_page_ (Osmosis) - An Osmosis instance
 >
 >_page_ (Function) - A callback function with 3 arguments (`context`, `data`, `next`)
 >
@@ -55,6 +50,10 @@
 > 2. call `next(url)` where `url` is a URL to the next page
 >
 > 3. call `next(context, [data])` where `context` is the context of the next page and `data` (optional) is the current data object
+>
+>####param:
+>
+>_param_ (optional) - An string for the GET query parameter or POST data value that represents the page number.
 >
 >####limit:
 >
