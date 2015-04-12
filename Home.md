@@ -29,19 +29,21 @@
 
 >Follow URLs found within the element text or `attr`
 
-###.page / .paginate( page , [param], [limit] )
+###.page / .paginate / .iterate( [command], param , [start] , limit )
 
->Paginate the previous command.
+>Paginate/iterate a parameter `limit` times for `command` or the previous command.
 >
->####page:
+>####command
+>
+>_command_ (Osmosis) - An osmosis instance, usually `.get` or `.post`
+>
+>####param:
+>_param_ (String) - A string with the next url.
+>
 >_page_ (String) - A selector string for the element with the next page URL.
 >
 >_page_ (String) - A selector string for an element with the current page number.
 > The element must be within a `<form>` and must have a `name` attribute.
->
->_page_ (Osmosis) - An Osmosis instance
->
->_page_ (Function) - A callback function with 3 arguments (`context`, `data`, `next`)
 >
 >The function must either:
 >
@@ -51,15 +53,9 @@
 >
 > 3. call `next(context, [data])` where `context` is the context of the next page and `data` (optional) is the current data object
 >
->####param:
->
->_param_ (optional) - An string for the GET query parameter or POST data value that represents the page number.
->
 >####limit:
 >
 >_limit_ (Number) - The number of pages to load.
->
->_limit_ (Function)
 
 ####.set([args])
 
