@@ -2,7 +2,10 @@
 
 ####.parse(string)
 
-Parse an HTML or XML string
+>Parse an HTML or XML string
+>
+>**args**
+>
 
 ####.\[post|get\](url, [data], [http_opts])
 
