@@ -40,7 +40,9 @@
 >
 >The function must either:
 > 1. return a string with the next URL
+>
 > 2. call `next(url)` where `url` is a URL to the next page
+>
 > 3. call `next(context, [data])` where `context` is the context of the next page and `data` (optional) is the current data object
 
 ####.set([args])
