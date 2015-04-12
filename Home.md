@@ -7,10 +7,13 @@
 >#####Arguments:
 >_string_ - A string or buffer containing the HTML/XML data
 
-####.post/.get(url, [data], [http_opts])
+##.post/.get(url, [data], [opts], [callback])
 
->HTTP request. Relative URLs are accepted.
+>HTTP request
 >
+>#####Arguments:
+>_url_ - A string containing a URL, which can be relative to the current context.
+>_data_ (optional) - An object containing GET query string data or POST request data.
 
 ####.find(selector, ['.nextPage' or nextPage()])
 
