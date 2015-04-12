@@ -7,7 +7,7 @@
 >#####Arguments
 >_string_ - A string or buffer containing the HTML/XML data
 
-####.\[post|get\](url, [data], [http_opts])
+####.post/.get(url, [data], [http_opts])
 
 HTTP request. Relative URLs are accepted.
 
