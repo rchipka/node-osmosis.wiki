@@ -39,6 +39,7 @@
 >_arg_ (Function) - A callback function.
 >
 >The function must either:
+>
 > 1. return a string with the next URL
 >
 > 2. call `next(url)` where `url` is a URL to the next page
