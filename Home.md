@@ -7,8 +7,7 @@
 >#####Arguments:
 >_string_ - A string or buffer containing the HTML/XML data
 
-####.get(url, [data], [opts], [callback])
-####.post(url, [data], [opts], [callback])
+####.get / .post(url, [data], [opts], [callback])
 
 >HTTP request
 >
