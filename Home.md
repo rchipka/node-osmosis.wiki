@@ -29,6 +29,11 @@ Find elements based on `selector` within the current context
 
 Follow URLs found within the element text or `attr`
 
+###.page / .paginate( selector )
+
+>Paginate the previous command.
+>
+
 ####.set([args])
 
 Find and set values for the `data` object
