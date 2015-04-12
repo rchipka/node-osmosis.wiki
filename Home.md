@@ -19,7 +19,7 @@
 >_opts_ (optional) - An object containing HTTP request options.
 >
 >_callback_ (optional) - A function called after making the request.
->The callback function should have 3 arguments `context`, `data`, `next`. The callback must call `next` at least once.
+>The callback function should have 3 arguments: `context`, `data`, `next`, and must call `next` at least once.
 
 ####.find(selector, ['.nextPage' or nextPage()])
 
