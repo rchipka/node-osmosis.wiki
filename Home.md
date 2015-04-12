@@ -29,14 +29,21 @@
 
 >Follow URLs found within the element text or `attr`
 
-###.page / .paginate( arg , [limit] )
+###.page / .paginate( page , [limit] )
 
 >Paginate the previous command.
 >
 >#####Arguments:
->_arg_ (String) - A selector string for the element with the next page URL.
+>_page_ (String) - A selector string for the element with the next page URL.
 >
->_arg_ (Function) - A callback function.
+>_page_ (Object) - An object containing information about the next page.
+>
+> ```javascript
+> {
+> }
+> ```
+>
+>_page_ (Function) - A callback function with 3 arguments (`context`, `data`, `next`)
 >
 >The function must either:
 >
@@ -45,6 +52,10 @@
 > 2. call `next(url)` where `url` is a URL to the next page
 >
 > 3. call `next(context, [data])` where `context` is the context of the next page and `data` (optional) is the current data object
+>
+>_limit_ (Number) - The number of pages to load.
+>
+>_limit_ (Function)
 
 ####.set([args])
 
