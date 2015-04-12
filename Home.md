@@ -36,6 +36,9 @@
 >####page:
 >_page_ (String) - A selector string for the element with the next page URL.
 >
+>_page_ (String) - A selector string for an element with the current page number.
+> The element can be any element within a `<form>` with a `name` attribute.
+>
 >_page_ (Object) - An object containing information about the next page.
 >
 > ```javascript
