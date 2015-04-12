@@ -4,7 +4,7 @@
 
 >Parse an HTML or XML string
 >
->##Arguments
+>####Arguments
 >_string_ - A string or buffer containing the HTML/XML data
 
 ####.post/.get(url, [data], [http_opts])
