@@ -33,7 +33,7 @@
 
 >Paginate the previous command.
 >
->#####page:
+>####page:
 >_page_ (String) - A selector string for the element with the next page URL.
 >
 >_page_ (Object) - An object containing information about the next page.
@@ -52,6 +52,8 @@
 > 2. call `next(url)` where `url` is a URL to the next page
 >
 > 3. call `next(context, [data])` where `context` is the context of the next page and `data` (optional) is the current data object
+>
+>####limit:
 >
 >_limit_ (Number) - The number of pages to load.
 >
