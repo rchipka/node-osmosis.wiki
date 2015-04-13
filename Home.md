@@ -2,7 +2,7 @@
 
 ##.data
 >#####( callback( data ) )
->Get data stored via `set`
+>Get data stored via `.set`
 
 ##.debug
 >#####( callback( msg ) )
