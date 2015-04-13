@@ -1,5 +1,9 @@
 ##Command reference
 
+##.data
+>#####( callback( data ) )
+>Get data stored via `set`
+
 ##.parse
 >#####( string )
 >Parse an HTML or XML string
@@ -71,10 +75,6 @@
 ##.then
 >#####( callback( context, data, next ) )
 >Calls `callback` with the context of the current element.
-
-####.data(callback(data))
-
-Get data stored via `set`
 
 ####.log(callback(msg))
 
