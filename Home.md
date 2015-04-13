@@ -1,7 +1,7 @@
 ##Command reference
 
-###.parse( string )
-
+###.parse
+>###[XML/HTML]
 >Parse an HTML or XML string
 >
 >#####Arguments:
