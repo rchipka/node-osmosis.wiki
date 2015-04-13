@@ -16,6 +16,14 @@
 >#####( callback( msg ) )
 >Call `callback` when any error messages are received
 
+##.find
+>#####( selector )
+>Find elements based on `selector` within the current context
+
+##.follow
+>#####( [selector] )
+>Follow URLs found within the element text or `attr`
+
 ##.parse
 >#####( string )
 >Parse an HTML or XML string
@@ -36,14 +44,6 @@
 >
 >_callback_ (optional) - A function called after making the request.
 >Just like [.then](https://github.com/rc0x03/node-osmosis/wiki/05.-then), the callback function should have 3 arguments (`context`, `data`, `next`) and must call `next` at least once.
-
-##.find
->#####( selector )
->Find elements based on `selector` within the current context
-
-##.follow
->#####( [selector] )
->Follow URLs found within the element text or `attr`
 
 ##.page / .paginate
 >#####( selector , [limit] )
