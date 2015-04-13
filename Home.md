@@ -38,6 +38,23 @@
 >_callback_ (optional) - A function called after making the request.
 >Just like [.then](https://github.com/rc0x03/node-osmosis/wiki/05.-then), the callback function should have 3 arguments (`context`, `data`, `next`) and must call `next` at least once.
 
+##.log
+>( callback( msg ) )
+>Call `callback` when any log messages are received
+
+##.login
+>#####( user , pass , [success] , [fail] )
+>Submit a login form. Finds a form containing `input[type="password"]` and uses that as the password field while using the previous `<input>` element as the user field.
+>
+>#####Arguments:
+>_user_ - A string containing a username, email address, etc.
+>
+>_pass_ - A password string
+>
+>_success_ (optional) - A selector string determining if the login attempt succeeded
+>
+>_fail_ (optional) - A selector string determining if the login attempt failed
+
 ##.parse
 >#####( string )
 >Parse an HTML or XML string
@@ -67,19 +84,6 @@
 >#####Arguments:
 >_selector_ - A selector for the `<form>` element
 
-##.login
->#####( user , pass , [success] , [fail] )
->Submit a login form. Finds a form containing `input[type="password"]` and uses that as the password field while using the previous `<input>` element as the user field.
->
->#####Arguments:
->_user_ - A string containing a username, email address, etc.
->
->_pass_ - A password string
->
->_success_ (optional) - A selector string determining if the login attempt succeeded
->
->_fail_ (optional) - A selector string determining if the login attempt failed
-
 ##.set
 >#####([args])
 >Find and set values for the `data` object
@@ -87,7 +91,3 @@
 ##.then
 >#####( callback( context, data, next ) )
 >Calls `callback` with the context of the current element.
-
-####.log(callback(msg))
-
-Call `callback` when any log messages are received
