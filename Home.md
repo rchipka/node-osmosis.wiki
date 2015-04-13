@@ -55,13 +55,6 @@
 >
 >_fail_ (optional) - A selector string determining if the login attempt failed
 
-##.parse
->#####( string )
->Parse an HTML or XML string
->
->#####Arguments:
->_string_ - A string or buffer containing the HTML/XML data
-
 ##.page / .paginate
 >#####( selector , [limit] )
 >Paginate the previous command `limit` times based on `selector`.
@@ -77,16 +70,23 @@
 >
 >_limit_ (String) - A selector for an element whose value contains the total number of pages.
 
+##.parse
+>#####( string )
+>Parse an HTML or XML string
+>
+>#####Arguments:
+>_string_ - A string or buffer containing the HTML/XML data
+
+##.set
+>#####([args])
+>Find and set values for the `data` object
+
 ##.submit
 >#####( selector , [data] )
 >Submit a form
 >
 >#####Arguments:
 >_selector_ - A selector for the `<form>` element
-
-##.set
->#####([args])
->Find and set values for the `data` object
 
 ##.then
 >#####( callback( context, data, next ) )
