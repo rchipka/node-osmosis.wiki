@@ -64,13 +64,13 @@
 >
 >_fail_ (optional) - A selector string determining if the login attempt failed
 
-####.set([args])
+##.set
+>#####([args])
+>Find and set values for the `data` object
 
-Find and set values for the `data` object
-
-####.then(callback(context, data, next))
-
-Calls `callback` with the context of the current element.
+##.then
+>#####( callback( context, data, next ) )
+>Calls `callback` with the context of the current element.
 
 ####.data(callback(data))
 
