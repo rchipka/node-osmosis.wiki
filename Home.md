@@ -14,7 +14,7 @@
 >#####Arguments:
 >_url_ - A string containing a URL, which can be relative to the current context.
 >
->_data_ (optional) - An object containing GET query string data or POST request data.
+>_data_ (optional) - An object containing GET query parameters or POST request data.
 >
 >_opts_ (optional) - An object containing HTTP request options.
 >
@@ -31,19 +31,12 @@
 
 ###.page / .paginate( [command], selector , [limit] )
 
->Paginate `command` or the previous command `limit` times.
->
->####command
->
->_command_ (optional) - An Osmosis instance, usually `.get` or `.post`
+>Paginate the previous command `limit` times based on `selector`.
 >
 >####selector:
->_selector_ (String) - A selector string for the element with the next page URL.
+>_selector_ (String) - A selector string for the element with the next page URL or page parameter value.
 >
->_selector_ (String) - A selector string for an element with the current page number.
-> The element must be within a `<form>` element and must have a `name` attribute.
->
->_selector_ (Object) - An object where each `key` is a query parameter and each `value` is a selector or an increment amount (1, -1, etc.).
+>_selector_ (Object) - An object where each `key` is a query parameter and each `value` is either a selector or an increment amount (1, -1, etc.).
 >
 >####limit:
 >
