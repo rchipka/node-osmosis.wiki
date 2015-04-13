@@ -25,12 +25,12 @@
 >#####( selector )
 >Find elements based on `selector` within the current context
 
-##.follow( [selector] )
-
+##.follow
+>#####( [selector] )
 >Follow URLs found within the element text or `attr`
 
-###.page / .paginate( selector , [limit] )
-
+##.page / .paginate
+>#####( selector , [limit] )
 >Paginate the previous command `limit` times based on `selector`.
 >
 >####selector:
@@ -44,15 +44,15 @@
 >
 >_limit_ (String) - A selector for an element whose value contains the total number of pages.
 
-###.submit( selector , [data] )
-
+##.submit
+>#####( selector , [data] )
 >Submit a form
 >
 >#####Arguments:
 >_selector_ - A selector for the `<form>` element
 
-###.login( user , pass , [success] , [fail] )
-
+##.login
+>#####( user , pass , [success] , [fail] )
 >Submit a login form. Finds a form containing `input[type="password"]` and uses that as the password field while using the previous `<input>` element as the user field.
 >
 >#####Arguments:
