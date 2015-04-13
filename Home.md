@@ -29,7 +29,7 @@
 
 >Follow URLs found within the element text or `attr`
 
-###.page / .paginate( [command], selector , [limit] )
+###.page / .paginate( selector , [limit] )
 
 >Paginate the previous command `limit` times based on `selector`.
 >
