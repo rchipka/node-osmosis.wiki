@@ -1,30 +1,30 @@
 ##Command reference
 
-##.data
+##data
 >#####( callback( data ) )
 >Get data stored via `.set`
 
-##.debug
+##debug
 >#####( callback( msg ) )
 >Call `callback` when any debug messages are received
 
-##.done
+##done
 >#####( callback )
 >Calls `callback` when parsing has completely finished
 
-##.error
+##error
 >#####( callback( msg ) )
 >Call `callback` when any error messages are received
 
-##.find
+##find
 >#####( selector )
 >Find elements based on `selector` within the current context
 
-##.follow
+##follow
 >#####( [selector] )
 >Follow URLs found within the element text or `attr`
 
-##.get / .post
+##get / post
 >#####( url , [data] , [opts] , [callback] )
 >HTTP request
 >
@@ -38,11 +38,11 @@
 >_callback_ (optional) - A function called after making the request.
 >Just like [.then](https://github.com/rc0x03/node-osmosis/wiki/05.-then), the callback function should have 3 arguments (`context`, `data`, `next`) and must call `next` at least once.
 
-##.log
+##log
 >#####( callback( msg ) )
 >Call `callback` when any log messages are received
 
-##.login
+##login
 >#####( user , pass , [success] , [fail] )
 >Submit a login form. Finds a form containing `input[type="password"]` and uses that as the password field while using the previous `<input>` element as the user field.
 >
@@ -55,7 +55,7 @@
 >
 >_fail_ (optional) - A selector string determining if the login attempt failed
 
-##.page / .paginate
+##page / paginate
 >#####( selector , [limit] )
 >Paginate the previous command `limit` times based on `selector`.
 >
@@ -70,24 +70,24 @@
 >
 >_limit_ (String) - A selector for an element whose value contains the total number of pages.
 
-##.parse
+##parse
 >#####( string )
 >Parse an HTML or XML string
 >
 >#####Arguments:
 >_string_ - A string or buffer containing the HTML/XML data
 
-##.set
+##set
 >#####([args])
 >Find and set values for the `data` object
 
-##.submit
+##submit
 >#####( selector , [data] )
 >Submit a form
 >
 >#####Arguments:
 >_selector_ - A selector for the `<form>` element
 
-##.then
+##then
 >#####( callback( context, data, next ) )
 >Calls `callback` with the context of the current element.
