@@ -44,6 +44,26 @@
 >
 >_limit_ (String) - A selector for an element whose value contains the total number of pages.
 
+###.submit( selector , [data] )
+
+>Submit a form
+>
+>#####Arguments:
+>_selector_ - A selector for the `<form>` element
+
+###.login( user , pass , [success] , [fail] )
+
+>Submit a login form. Finds a form with `input[type="password"]` and uses that as the password field while using the previous `<input>` as the user field.
+>
+>#####Arguments:
+>_user_ - A string containing a username, email address, etc.
+>
+>_pass_ - A password string
+>
+>_success_ (optional) - A selector string determining if the login attempt succeeded
+>
+>_fail_ (optional) - A selector string determining if the login attempt failed
+
 ####.set([args])
 
 Find and set values for the `data` object
