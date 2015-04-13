@@ -53,7 +53,7 @@
 
 ###.login( user , pass , [success] , [fail] )
 
->Submit a login form. Finds a form containing `input[type="password"]` and uses that as the password field while using the previous `<input>` as the user field.
+>Submit a login form. Finds a form containing `input[type="password"]` and uses that as the password field while using the previous `<input>` element as the user field.
 >
 >#####Arguments:
 >_user_ - A string containing a username, email address, etc.
