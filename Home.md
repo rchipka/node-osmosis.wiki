@@ -1,14 +1,14 @@
 ##Command reference
 
 ##.parse
->####(string)
+>####( string )
 >Parse an HTML or XML string
 >
 >#####Arguments:
 >_string_ - A string or buffer containing the HTML/XML data
 
-###.get / .post( url , [data] , [opts] , [callback] )
-
+##.get / .post
+>####( url , [data] , [opts] , [callback] )
 >HTTP request
 >
 >#####Arguments:
