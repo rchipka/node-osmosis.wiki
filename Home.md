@@ -39,7 +39,7 @@
 >Just like [.then](https://github.com/rc0x03/node-osmosis/wiki/05.-then), the callback function should have 3 arguments (`context`, `data`, `next`) and must call `next` at least once.
 
 ##.log
->( callback( msg ) )
+>#####( callback( msg ) )
 >Call `callback` when any log messages are received
 
 ##.login
