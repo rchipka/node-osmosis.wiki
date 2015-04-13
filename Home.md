@@ -29,23 +29,27 @@
 
 >Follow URLs found within the element text or `attr`
 
-###.page / .paginate( [command], selector , limit )
+###.page / .paginate( [command], selector , [limit] )
 
->Paginate/iterate `command` or the previous command `limit` times with new `param`.
+>Paginate `command` or the previous command `limit` times.
 >
 >####command
 >
->_command_ (optional) - An osmosis instance, usually `.get` or `.post`
+>_command_ (optional) - An Osmosis instance, usually `.get` or `.post`
 >
->####param:
->_param_ (String) - A selector string for the element with the next page URL.
+>####selector:
+>_selector_ (String) - A selector string for the element with the next page URL.
 >
->_param_ (String) - A selector string for an element with the current page number.
+>_selector_ (String) - A selector string for an element with the current page number.
 > The element must be within a `<form>` element and must have a `name` attribute.
+>
+>_selector_ (Object) - An object where each `key` is a query parameter and each `value` is a selector or an increment amount (1, -1, etc.).
 >
 >####limit:
 >
 >_limit_ (Number) - The number of pages to load.
+>
+>_limit_ (String) - A selector for an element whose value contains the total number of pages.
 
 ####.set([args])
 
