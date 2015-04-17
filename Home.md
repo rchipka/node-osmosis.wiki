@@ -8,6 +8,10 @@
 >#####( callback( msg ) )
 >Call `callback` when any debug messages are received
 
+##doc
+>#####()
+>Reset the current context to the `Document`
+
 ##done
 >#####( callback )
 >Calls `callback` when parsing has completely finished
