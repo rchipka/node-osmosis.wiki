@@ -9,7 +9,6 @@
 >Call `callback` when any debug messages are received
 
 ##doc
->#####()
 >Reset the current context to the `Document`
 
 ##done
