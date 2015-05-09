@@ -1,5 +1,9 @@
 ##Command reference
 
+##config
+>#####( opts )
+>Set HTTP options and configure Osmosis
+
 ##data
 >#####( callback( data ) )
 >Get data stored via `.set`
