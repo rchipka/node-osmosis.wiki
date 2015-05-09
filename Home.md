@@ -66,12 +66,10 @@
 >_selector_ (String) - A selector string for the element with the next page URL or page parameter value.
 >
 >_selector_ (Object) - An object where each `key` is a query parameter and each `value` is either a selector or an increment amount (1, -1, etc.).
+
+##pause / resume / stop
 >
->####limit:
->
->_limit_ (Number) - The number of pages to load.
->
->_limit_ (String) - A selector for an element whose value contains the total number of pages.
+>Pause, resume or stop an osmosis instance.
 
 ##parse
 >#####( string )
