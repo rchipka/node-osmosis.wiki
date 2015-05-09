@@ -15,6 +15,14 @@
 ##doc
 >Reset the current context to the `Document`
 
+##dom
+>#####( context )
+>Create a DOM object from a given `context`
+>
+>#####( callback )
+>Create a DOM object from the current context.
+>`callback` is called with 3 arguments: `window`, `data`, `next` and must call `next` at least once.
+
 ##done
 >#####( callback )
 >Calls `callback` when parsing has completely finished
