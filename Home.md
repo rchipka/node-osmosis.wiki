@@ -7,6 +7,8 @@
 ##data
 >#####( callback( data ) )
 >Get data stored via `.set`
+>
+>#####(
 
 ##debug
 >#####( callback( msg ) )
@@ -91,8 +93,11 @@
 >_string_ - A string or buffer containing the HTML/XML data
 
 ##set
->#####([args])
->Find and set values for the `data` object
+>#####( name , selector)
+>Set `name` to the value of `selector`
+>
+>#####( obj )
+>Set each `key` to the value of each `val`.
 
 ##submit
 >#####( selector , [data] )
