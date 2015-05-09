@@ -8,7 +8,11 @@
 >#####( callback( data ) )
 >Get data stored via `.set`
 >
->#####(
+>#####( null )
+>Empty the data object
+>
+>#####( obj )
+>Add or replace each `key` in the data object with a new `val`
 
 ##debug
 >#####( callback( msg ) )
