@@ -39,7 +39,7 @@
 
 ##find
 >#####( selector )
->Find elements based on `selector` within the current context
+>Find elements based on `selector` within the document
 
 ##follow
 >#####( [selector] )
