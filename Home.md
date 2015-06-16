@@ -85,7 +85,7 @@
 > * an element with the next page URL in its inner text or in an attribute that commonly contains a URL (href, src, etc.)
 > * an element whose `name` and `value` attributes will respectively be added or replaced in the next page query.
 >
->_selector_ (Object) - An object where each `key` is a query parameter name and each `value` is either a selector or an increment amount (1, -1, etc.).
+>_selector_ (Object) - An object where each `key` is a query parameter name and each `value` is either a selector or an increment amount (+1, -1, etc.).
 >
 >####limit:
 >_limit_ (Number) - Total number of "next page" requests to make.
@@ -96,9 +96,9 @@
 > .paginate('link[rel="next"]@href') // go to `link` `@href`
 > .paginate('input[name="page"]') // update `page` parameter of the next query
 >
-> // add +20 to the `startIndex` query parameter
+> // add 20 to the `startIndex` query parameter
 > // set `page` query parameter to `a.nextPage` content
-> .paginate({ startIndex: 20,  page: 'a.nextPage' })
+> .paginate({ startIndex: +20,  page: 'a.nextPage' })
 > ```
 >
 
