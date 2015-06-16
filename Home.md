@@ -78,7 +78,7 @@
 
 ##page / paginate
 >#####( selector , [limit] )
->Paginate the previous command `limit` times based on `selector`.
+>Paginate the previous request `limit` times based on `selector`.
 >
 >####selector:
 >_selector_ (String) - A selector string for the element with the next page URL or page parameter value.
