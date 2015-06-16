@@ -81,7 +81,7 @@
 >Paginate the previous request `limit` times based on `selector`.
 >
 >####selector:
->_selector_ (String) - A selector string for the element with the next page URL or page parameter value.
+>_selector_ (String) - A selector string for an element with the next page URL or an element with the next page parameter `name` and `value`.
 >
 >_selector_ (Object) - An object where each `key` is a query parameter and each `value` is either a selector or an increment amount (1, -1, etc.).
 
