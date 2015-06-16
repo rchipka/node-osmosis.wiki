@@ -83,8 +83,9 @@
 >####selector:
 >_selector_ (String) - A selector string for either:
 > * an element with the next page URL in its inner text or in an attribute that commonly contains a URL.
-> Example:
+> Example elements: <a href="URL">, <link rel="URL">, etc. 
 > * an element whose `name` and `value` attributes will respectively be added or replaced in the next page query.
+> Example: <input name="page" value="2"/> == "?..otherParams..&page=2"
 >
 >_selector_ (Object) - An object where each `key` is a query parameter and each `value` is either a selector or an increment amount (1, -1, etc.).
 
