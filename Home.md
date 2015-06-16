@@ -97,7 +97,7 @@
 > .paginate('input[name="page"]') // update `page` parameter of the next query
 >
 > // add 20 to the `startIndex` query parameter
-> // set `page` query parameter to `a.currentpage` content
+> // set `page` query parameter to `a.currentPage` content
 > .paginate({ startIndex: 20,  page: 'a.currentPage' })
 > ```
 >
