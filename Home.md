@@ -98,7 +98,8 @@
 >
 > // adds 20 to the `startIndex` query parameter
 > // sets `page` query parameter to `a.nextPage` content
-> .paginate({ startIndex: +20,  page: 'a.nextPage' })
+> // stops after 15 requests
+> .paginate({ startIndex: +20,  page: 'a.nextPage' }, 15)
 > ```
 >
 
