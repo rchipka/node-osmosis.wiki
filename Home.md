@@ -88,7 +88,7 @@
 >_selector_ (Object) - An object where each `key` is a query parameter and each `value` is either a selector or an increment amount (1, -1, etc.).
 >
 >####limit:
->_limit_ (Number) - Number of requests to make (_not_ including the original request).
+>_limit_ (Number) - Total number of "next page" requests to make.
 >
 >###Examples:
 > ```javascript
