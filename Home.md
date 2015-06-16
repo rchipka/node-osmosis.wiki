@@ -95,6 +95,7 @@
 > .paginate('a.nextPage') // go to `a.nextPage` `@href`
 > .paginate('link[rel="next"]@href') // go to `link` `@href`
 > .paginate('input[name="page"]') // update `page` parameter of the next query
+> .paginate({ startIndex: 20,  page: 'a.currentPage' }) // add 20 to the `startIndex` query parameter and set `page` query parameter to `a.currentpage` content
 > ```
 >
 
