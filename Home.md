@@ -43,7 +43,7 @@
 
 ##follow
 >#####( [selector] )
->Follow URLs found within the current element text or common URL attributes (href, src, etc) or within the provided `selector`.
+>Follow URLs found via `selector`. If `selector` isn't provided, `follow` will search the current element text or common URL attributes (href, src, etc).
 >
 >###Examples:
 >```javascript
