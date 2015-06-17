@@ -135,10 +135,10 @@
 .set('title') // set 'title' to current element text
 .set('title', 'a.title') // set 'title' to text of 'a.title'
 .set({ 
-    'title':  'a.title',
-    'description': 'p.description',
-    'url': 'a.permalink @href',
-    'images': ['img @src'],
+    title:  'a.title',
+    description: 'p.description',
+    url: 'a.permalink @href',
+    images: ['img @src'],
     comments: [
         osmosis
         .follow('a.comments')
