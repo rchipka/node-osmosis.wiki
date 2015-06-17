@@ -11,7 +11,7 @@
 >#####( null )
 >Empty the data object
 >
->#####( obj )
+>#####( object )
 >Add or replace each `key` in the data object with a new `val`
 
 ##debug
@@ -127,7 +127,7 @@
 >#####( name , selector)
 >Set `name` to the value of `selector`
 >
->#####( obj )
+>#####( object )
 >Set each `key` to the value of each `val` selector.
 >
 >####Examples:
