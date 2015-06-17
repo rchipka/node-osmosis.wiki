@@ -45,7 +45,7 @@
 >#####( [selector] )
 >Follow URLs found via `selector`. If `selector` isn't provided, `follow` will search the current element text or common URL attributes (href, src, etc).
 >
->###Examples:
+>####Examples:
 >```javascript
 .follow('a')
 .follow('a@href')
@@ -99,7 +99,7 @@
 >####limit:
 >_limit_ (Number) - Total number of "next page" requests to make.
 >
->###Examples:
+>####Examples:
 > ```javascript
 > .paginate('a.nextPage') // go to `a.nextPage` `@href`
 > .paginate('link[rel="next"]@href') // go to `link` `@href`
@@ -130,7 +130,7 @@
 >#####( obj )
 >Set each `key` to the value of each `val` selector.
 >
->###Examples:
+>####Examples:
 >```javascript
 .set('title') // set 'title' to current element text
 .set('title', 'a.title') // set 'title' to text of 'a.title'
