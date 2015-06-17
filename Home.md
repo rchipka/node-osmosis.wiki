@@ -44,6 +44,15 @@
 ##follow
 >#####( [selector] )
 >Follow URLs found within the element text or `attr`
+>
+>###Examples:
+>```javascript
+.follow('a')
+.follow('a@href')
+.follow('span.outlink')
+.follow('input.cloneURL@value')
+.follow('link[type="application/rss+xml"]@href')
+>```
 
 ##get / post
 >#####( url , [data] , [opts] , [callback] )
