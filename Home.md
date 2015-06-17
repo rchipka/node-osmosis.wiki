@@ -128,7 +128,44 @@
 >Set `name` to the value of `selector`
 >
 >#####( obj )
->Set each `key` to the value of each `val`.
+>Set each `key` to the value of each `val` selector.
+>
+>###Examples:
+>```javascript
+// set 'title' to current element text
+o.set('title')
+
+// set 'title' to text of 'a.title'
+o.set('title', 'a.title')
+
+// set multiple
+o.set({
+    
+    // set 'title' to text of 'a.title'
+    'title':  'a.title',
+    
+    // set 'description' to text of 'p.description'
+    'description': 'p.description',
+    
+    // set 'url' to 'a.permalink' href attribute
+    'url': 'a.permalink @href',
+    
+    // set 'images[]' to the 'src' attribute of each '<img>'
+    'images': ['img @src'],
+
+    // set objects in comments[] array
+    comments: [
+        osmosis
+        .follow('a.comments')
+        .find('div.comment')
+        .set({
+            'author': '.author'
+            'content': 'p.content',
+            'date': '.date'
+        })
+    ]
+});
+>```
 
 ##submit
 >#####( selector , [data] )
