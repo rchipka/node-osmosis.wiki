@@ -175,7 +175,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >The `next` argument is a function that will call the next command. The `next` function **must** be called at least once. It takes two arguments: context and data. If you wish to stop a context from moving down the command chain, simply call `next(null)` or `next(false)`.
 >
 >####Functions
->The callback has functions bound to its `this` value:
+>The callback will have these functions bound to its `this` value:
 >
 >* this.request(method, url, [data], callback([err], context), [opts])
 >* this.log(msg)
@@ -183,7 +183,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >* this.error(msg)
 >
 >####Properties
->The callback has these properties:
+>The callback will have these properties:
 >
 >* this.**instance** - The Osmosis instance number that this command is in.
 >* this.**depth** - The current position in the command chain.
@@ -194,9 +194,9 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >####Examples:
 >
 >
-**Example 1:** find every `ul > li` and pass it to the next command
-
-```javascript
+>**Example 1:** find every `ul > li` and pass it to the next command
+>
+>```javascript
 osmosis
 ...
 .then(function(context, data, next) {
@@ -205,20 +205,20 @@ osmosis
         next(item, data);
     })
 })
-```
-
-**Example 2:** set `data.url` to the current page URL
-```javascript
+>```
+>
+>**Example 2:** set `data.url` to the current page URL
+>```javascript
 osmosis
 ...
 .then(function(context, data, next) {
     data.url = context.doc().url;
     next(context, data);
 })
-```
-
-**Example 3:** don't continue with this context if there's no last name
-```javascript
+>```
+>
+>**Example 3:** don't continue with this context if there's no last name
+>```javascript
 osmosis
 ...
 .then(function(context, data, next) {
@@ -227,4 +227,4 @@ osmosis
     else
         next(context, data);
 })
-```
+>```
