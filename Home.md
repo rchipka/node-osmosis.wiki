@@ -8,7 +8,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 
 ##data
 >#####( callback( data ) )
->Get data stored via `.set`
+>Calls `callback` with the current data object
 >
 >#####( null )
 >Empty the data object
