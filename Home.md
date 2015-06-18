@@ -212,7 +212,7 @@ osmosis
 osmosis
 ...
 .then(function(context, data, next) {
-    data.url = context.doc().url;
+    data.url = context.doc().request.url;
     next(context, data);
 })
 >```
