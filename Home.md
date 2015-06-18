@@ -161,7 +161,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >#####Arguments:
 >_selector_ - A selector for the `<form>` element
 >
->_data_ (optional) - An object where each `key` and `value` represents a query parameter name and value
+>_data_ (optional) - An object where each `key` and `value` represents a form input name and value
 
 ##then
 >#####( callback( context, data, next ) )
