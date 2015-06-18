@@ -1,5 +1,7 @@
 ##Command reference
 
+These are all of the "commands" that are available for chaining in an Osmosis instance.
+
 ##config
 >#####( opts )
 >Set HTTP options and configure Osmosis
