@@ -101,6 +101,8 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >####limit:
 >_limit_ (Number) - Total number of "next page" requests to make.
 >
+>_limit_ (String) - A selector string for an element containing the total number of requests to make.
+>
 >####Examples:
 > ```javascript
 > .paginate('a.nextPage') // go to `a.nextPage` `@href`
