@@ -27,8 +27,8 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >#####( callback )
 >Create a DOM object from the current context.
 >
->The `callback` will be be called with 3 arguments (`window`, `data`, and `next`)
->The `next([window], [data])` function must be called at least once
+>The `callback` will be be called with 3 arguments (`window`, `data`, and `next`).
+>The `next([context], [data])` function must be called at least once
 
 ##done
 >#####( callback )
