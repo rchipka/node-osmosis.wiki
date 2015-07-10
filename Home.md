@@ -41,7 +41,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 
 ##find
 >#####( selector )
->Find elements based on `selector` within the document
+>Find elements based on `selector` anywhere within the current document
 
 ##follow
 >#####( [selector] )
