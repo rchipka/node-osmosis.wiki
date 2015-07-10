@@ -140,7 +140,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >#####( object )
 >Set each `key` to the value of each `val` selector.
 >
->####Examples:
+>- - -
 >```javascript
 .set('title') // set 'title' to current element text
 .set('title', 'a.title') // set 'title' to text of 'a.title'
