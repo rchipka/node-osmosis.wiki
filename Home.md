@@ -4,7 +4,6 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 
 ##config
 >#####( opts )
->___
 >Set HTTP options and configure Osmosis
 
 ##data
