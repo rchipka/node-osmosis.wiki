@@ -62,17 +62,13 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >#####( url , [data] , [opts] , [callback] )
 >HTTP request
 >
->##### url
-> A string containing a URL, which can be relative to the current context.
+>_url_ - A string containing a URL, which can be relative to the current context.
 >
->##### data (optional)
-> An object containing GET query parameters or POST request data.
+>_data_ (optional) - An object containing GET query parameters or POST request data.
 >
->##### opts (optional)
-> An object containing HTTP request options.
+>_opts_ (optional) - An object containing HTTP request options.
 >
->##### callback (optional)
->A function called after making the request.
+>_callback_ (optional) - A function called after making the request.
 >Just like [.then](https://github.com/rc0x03/node-osmosis/wiki#then), the callback function should have 3 arguments (`context`, `data`, `next`) and must call `next` at least once.
 >- - -
 >_Note:_ Query parameter values will be urlencoded by [needle](https://github.com/tomas/needle) so make sure that your parameter values are *not* urlencoded.
