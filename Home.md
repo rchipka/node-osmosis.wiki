@@ -80,7 +80,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 
 ##login
 >#####( user , pass , [success] , [fail] )
->Submit a login form. Finds the first form containing `input[type="password"]` and uses that as the password field while using the previous `<input>` element as the user field.
+>Submit a login form.
 >
 >#####Arguments:
 >_user_ - A string containing a username, email address, etc.
@@ -90,6 +90,9 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >_success_ (optional) - A selector string determining if the login attempt succeeded
 >
 >_fail_ (optional) - A selector string determining if the login attempt failed
+>- - -
+>######How it works
+>`login` finds the first form containing `input[type="password"]` and uses that input as the password field. It will use the preceding `<input>` element as the user field.
 
 ##page / paginate
 >#####( selector , [limit] )
