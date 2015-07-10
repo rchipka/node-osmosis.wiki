@@ -49,6 +49,8 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >
 >####Examples:
 >```javascript
+.follow()
+.follow('@href')
 .follow('a')
 .follow('a@href')
 .follow('span.outlink')
