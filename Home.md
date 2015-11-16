@@ -170,7 +170,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >_data_ (optional) - An object where each `key` and `value` represents a form input name and value
 
 ##then
->#####( callback( context, data, next ) )
+>#####( callback( context, data, [next], [done] ) )
 >Calls `callback` with the context of the current element.
 >
 >####context:
@@ -180,7 +180,13 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >The `data` argument contains values set via `osmosis.set`. This object can be modified in any way.
 >
 >####next:
->The `next` argument is a function that will call the next command. The `next` function **must** be called at least once. It takes two arguments: context and data. If you wish to stop a context from moving down the command chain, simply call `next(null)` or `next(false)`.
+>The `next` argument is a function that will call the next command. It takes two arguments: context and data.
+>
+>####done:
+>The `done` argument is a function to call when `then` will no longer call `next`.
+>This is _only_ required if `then` calls `next` asynchronously any number of times.
+>Note: If the `then` callback accepts `done` as an argument, it must _always_ call `done`,
+>even if `next` was never called.
 >
 >####Functions
 >The callback will have these functions bound to its `this` value:
@@ -229,10 +235,28 @@ osmosis
 >```javascript
 osmosis
 ...
-.then(function(context, data, next) {
+.then(function(context, data) {
     if (!data.lastname)
-        next(null);
-    else
-        next(context, data);
+        return;
+})
+>```
+>
+>**Example 4:** using the `done` function
+>```javascript
+osmosis
+...
+.then(function(context, data, next, done) {
+    if (db.connected == false) {
+        this.error('database disconnected');
+        done();
+        return;
+    }
+    data.someArray.forEach(function(obj, index) {
+        db.save(obj, function() {
+            next(context, data);
+            if (index == data.someArray.length-1)
+                dane();
+        })
+    })
 })
 >```
