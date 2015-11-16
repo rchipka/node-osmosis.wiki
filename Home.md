@@ -231,13 +231,13 @@ osmosis
 })
 >```
 >
->**Example 3:** don't continue with this context if there's no last name
+>**Example 3:** only continue if `lastname != undefined`
 >```javascript
 osmosis
 ...
-.then(function(context, data) {
-    if (!data.lastname)
-        return;
+.then(function(context, data, next) {
+    if (data.lastname != undefined)
+        next(context, data)
 })
 >```
 >
