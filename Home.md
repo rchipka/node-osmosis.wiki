@@ -2,6 +2,14 @@
 
 These are all of the "commands" that are available for chaining in an Osmosis instance.
 
+##click
+>#####( selector )
+>Click on nodes found by selector
+
+##contains
+>#####( string )
+>Discard any nodes whose contents do not match string
+
 ##config
 >#####( opts )
 >#####( key, val )
@@ -21,6 +29,14 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >#####( callback( msg ) )
 >Call `callback` when any debug messages are received
 
+>##delay
+>#####( seconds )
+>Delay starting next promise for `seconds` (float or int)
+
+##do
+>#####( osmosis..., osmosis... )
+>Call each Osmosis instance with the current context
+
 ##doc
 >Reset the current context to the `Document`
 
@@ -38,6 +54,14 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 ##error
 >#####( callback( msg ) )
 >Call `callback` when any error messages are received
+
+##failure/fail
+>#####( selector )
+>Discard any nodes that match `selector`
+
+##filter/success
+>#####filter( selector )
+>Discard any nodes that do not match `selector`
 
 ##find
 >#####( selector )
@@ -92,6 +116,10 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >- - -
 >######How it works
 >`login` finds the first form containing `input[type="password"]` and uses that input as the password field. It will use the preceding `<input>` element as the user field.
+
+##match
+>#####( [selector], RegExp )
+>Discard any nodes whose contents do not match `RegExp`
 
 ##page / paginate
 >#####( selector , [limit] )
