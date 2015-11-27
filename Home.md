@@ -213,7 +213,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >
 >####done:
 >The `done` argument is a function to call when `then` will no longer call `next`.
->This is _only_ required if `then` calls `next` asynchronously any number of times.
+>This is _only_ required if `then` calls `next` **asynchronously** any number of times.
 >Note: If the `then` callback accepts `done` as an argument, it must _always_ call `done`,
 >even if `next` was never called.
 >
