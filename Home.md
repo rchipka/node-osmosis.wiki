@@ -29,7 +29,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >#####( callback( msg ) )
 >Call `callback` when any debug messages are received
 
->##delay
+##delay
 >#####( seconds )
 >Delay starting next promise for `seconds` (float or int)
 
