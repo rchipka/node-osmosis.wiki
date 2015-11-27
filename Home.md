@@ -284,7 +284,7 @@ osmosis
         db.save(obj, function() {
             next(context, data);
             if (index == data.someArray.length-1)
-                dane();
+                done();
         })
     })
 })
