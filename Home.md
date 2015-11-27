@@ -225,15 +225,6 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >* this.**debug**(msg)
 >* this.**error**(msg)
 >
->####Properties
->The callback will have these properties:
->
->* this.**instance** - The Osmosis instance number that this command is in.
->* this.**depth** - The current position in the command chain.
->* this.**next** - The next command in the chain. Note that the `next()` argument is really just a shortcut for `this.next.start()`
->* this.**prev** - The previous command in the command chain.
->
->
 >####Examples:
 >
 >
