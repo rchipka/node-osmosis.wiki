@@ -2,6 +2,8 @@
 
 These are all of the "commands" that are available for chaining in an Osmosis instance.
 
+* [click](#click)
+
 ##click
 >#####( selector )
 >Click on nodes found by selector
