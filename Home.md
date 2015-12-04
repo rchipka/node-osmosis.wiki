@@ -3,6 +3,25 @@
 These are all of the "commands" that are available for chaining in an Osmosis instance.
 
 * [click](#click)
+* [config](#config)
+* [contains](#contains)
+* [data](#data)
+* [delay](#delay)
+* [do](#do)
+* [doc](#doc)
+* [dom](#dom)
+* [failure](#failure)
+* [filter](#filter)
+* [find](#find)
+* [follow](#follow)
+* [get/post](#get--post)
+* [login](#login)
+* [match](#match)
+* [paginate](#page--paginate)
+* [parse](#parse)
+* [set](#set)
+* [submit](#submit)
+* [then](#then)
 
 ##click
 >#####( selector )
