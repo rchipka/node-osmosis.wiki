@@ -82,7 +82,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >Discard any nodes that match `selector`
 
 ##filter/success
->#####filter( selector )
+>#####( selector )
 >Discard any nodes that do not match `selector`
 
 ##find
