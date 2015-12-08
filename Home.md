@@ -56,7 +56,8 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 
 ##do
 >#####( osmosis..., osmosis... )
->Call each Osmosis instance with the current context
+>Call each Osmosis instance with the current context.
+>This will always continue, even if an instance fails.
 
 ##doc
 >Reset the current context to the `Document`
