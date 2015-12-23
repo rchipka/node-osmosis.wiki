@@ -35,35 +35,6 @@ A command can have more than one context (i.e. element) for the next command to 
 
 Other commands, such as `log` and `set` do passive operations. They simply forward the current context.
 
-##The first command
-
-The first command is either `config`, `get`, `post`, or `parse`.
-
-Use `config` to configure global options
-
-```javascript
-// set a single value
-osmosis.config('concurrency', 3);
-
-// set a multiple values
-osmosis.config({
-    tries: 3,
-    timeout: 30 * 1000,
-    proxy: 'http://localhost:1080',
-});
-```
-
-Use `parse` to parse an HTML or XML string
-
-```javascript
-osmosis.parse(html);
-```
-
-Use `get` or `post` to send an HTTP Request
-
-```javascript
-osmosis.get('http://google.com/search?q=parser', { page: 4 }, { proxy: 'http://localhost:1080' });
-```
 ##Command reference
 
 These are all of the "commands" that are available for chaining in an Osmosis instance.
