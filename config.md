@@ -29,6 +29,7 @@ console.log("opts: ", this.config())
 
  * `concurrency` - Number of simultaneous requests to make (default: 5)
  * `follow` - Number of redirects to follow (default: 3)
+ * `headers` - Custom request headers
  * `ignore_http_errors `- Parse 404, etc. responses
  * `keep_data` - Store the raw response data in `context.data`
  * `proxy` - Proxy string or array of proxy strings
