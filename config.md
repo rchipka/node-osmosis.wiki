@@ -31,7 +31,7 @@ console.log("opts: ", this.config())
  * `follow` - Number of redirects to follow (default: 3)
  * `headers` - Custom request headers
  * `ignore_http_errors `- Parse 404, etc. responses
- * `keep_data` - Store the raw response data in `context.data`
+ * `keep_data` - Store the raw response data in `Document.response.data`
  * `proxy` - Proxy string or array of proxy strings
  * `timeout` - Request timeout in milliseconds (default: 30 seconds)
  * `tries` - Number of times to retry a failed request (default: 3)
