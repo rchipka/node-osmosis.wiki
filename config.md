@@ -27,11 +27,11 @@ console.log("opts: ", this.config())
 
 ### Options
 
- * concurrency - Number of simultaneous requests to make (default: 5)
- * ignore_http_errors - Parse 404, etc. responses
- * keep_data - Store the raw response data in `context.data`
- * follow - Number of redirects to follow (default: 3)
- * tries - Number of times to retry a failed request (default: 3)
- * timeout - Request timeout in milliseconds (default: 30 seconds)
- * proxy - Proxy string or array of proxy strings
- * user_agent - A user agent string
+ * `concurrency` - Number of simultaneous requests to make (default: 5)
+ * `follow` - Number of redirects to follow (default: 3)
+ * `ignore_http_errors `- Parse 404, etc. responses
+ * `keep_data` - Store the raw response data in `context.data`
+ * `proxy` - Proxy string or array of proxy strings
+ * `timeout` - Request timeout in milliseconds (default: 30 seconds)
+ * `tries` - Number of times to retry a failed request (default: 3)
+ * `user_agent` - A user agent string
