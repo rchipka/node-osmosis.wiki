@@ -4,7 +4,7 @@ Osmosis works by passing a context object and a data object down a command chain
 
 #####[context]
 The context object is an XML/HTML [Document](https://developer.mozilla.org/en-US/docs/Web/API/Document), [Element]
-(https://developer.mozilla.org/en-US/docs/Web/API/Element) or [Window](https://developer.mozilla.org/en-US/docs/Web/API/Window).
+(https://developer.mozilla.org/en-US/docs/Web/API/Element).
 
 #####[data]
 The data object is just a regular object that starts out empty.
