@@ -1,3 +1,69 @@
+## Getting Started
+
+Osmosis works by passing a context object and a data object down a command chain.
+
+#####[context]
+The context object is an XML/HTML [Document](https://github.com/polotek/libxmljs/wiki/Document) or [Element]
+(https://github.com/polotek/libxmljs/wiki/Element).
+
+#####[data]
+The data object is just a regular object that starts out empty.
+
+**Example:**
+
+```javascript
+osmosis
+.command1() // passes a context to command2
+.command2() // receives context and inherits all data values
+...
+
+osmosis
+.command3() // new instance doesn't receive context or data
+```
+
+####Contexts that might be passed
+
+#####New context
+
+Some commands select new elements or request new documents. These commands will pass a new context down the chain. For example `osmosis.find` will pass found elements to the next command.
+
+#####Multiple contexts
+
+A command can have more than one context (i.e. element) for the next command to process. Rather than pass an array of elements to the next command, it simply calls the next command once for each element.
+
+#####Same context
+
+Other commands, such as `log` and `set` do passive operations. They simply forward the current context.
+
+##The first command
+
+The first command is either `config`, `get`, `post`, or `parse`.
+
+Use `config` to configure global options
+
+```javascript
+// set a single value
+osmosis.config('concurrency', 3);
+
+// set a multiple values
+osmosis.config({
+    tries: 3,
+    timeout: 30 * 1000,
+    proxy: 'http://localhost:1080',
+});
+```
+
+Use `parse` to parse an HTML or XML string
+
+```javascript
+osmosis.parse(html);
+```
+
+Use `get` or `post` to send an HTTP Request
+
+```javascript
+osmosis.get('http://google.com/search?q=parser', { page: 4 }, { proxy: 'http://localhost:1080' });
+```
 ##Command reference
 
 These are all of the "commands" that are available for chaining in an Osmosis instance.
