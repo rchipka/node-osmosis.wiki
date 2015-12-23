@@ -1,3 +1,5 @@
+Osmosis is a utility for easily extracting data from HTML or XML documents.
+
 ##Command reference
 
 These are all of the "commands" that are available for chaining in an Osmosis instance.
