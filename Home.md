@@ -12,6 +12,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 * [do](#do)
 * [doc](#doc)
 * [dom](#dom)
+* [done](#done)
 * [failure](#failure)
 * [filter](#filter)
 * [find](#find)
