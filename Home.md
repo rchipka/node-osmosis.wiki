@@ -216,7 +216,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >Submit a form
 >
 >#####Arguments:
->_selector_ - A selector for the `<form>` element
+>_selector_ - A selector for the `<form>` element or `submit` button.
 >
 >_data_ (optional) - An object where each `key` and `value` represents a form input name and value
 
