@@ -1,6 +1,6 @@
 Osmosis is a utility for easily extracting data from HTML or XML documents.
 
-##Command reference
+## Command reference
 
 These are all of the "commands" that are available for chaining in an Osmosis instance.
 
@@ -26,77 +26,77 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 * [submit](#submit)
 * [then](#then)
 
-##click
->#####( selector )
+## click
+>##### ( selector )
 >Click on nodes found by selector
 
-##contains
->#####( string )
+## contains
+>##### ( string )
 >Discard any nodes whose contents do not match string
 
-##config
->#####( opts )
->#####( key, val )
+## config
+>##### ( opts )
+>##### ( key, val )
 >Set HTTP options and configure Osmosis
 
-##data
->#####( callback( data ) )
+## data
+>##### ( callback( data ) )
 >Calls `callback` with the current data object
 >
->#####( null )
+>##### ( null )
 >Empty the data object
 >
->#####( object )
+>##### ( object )
 >Add or replace each `key` in the data object with a new `val`
 
 ##debug
->#####( callback( msg ) )
+>##### ( callback( msg ) )
 >Call `callback` when any debug messages are received
 
-##delay
->#####( seconds )
+## delay
+>##### ( seconds )
 >Delay starting next promise for `seconds` (float or int)
 
-##do
->#####( osmosis..., osmosis... )
+## do
+>##### ( osmosis..., osmosis... )
 >Call each Osmosis instance with the current context.
 >This will always continue, even if an instance fails.
 
-##doc
+## doc
 >Reset the current context to the `Document`
 
-##dom
->#####( callback )
+## dom
+>##### ( callback )
 >Create a DOM object from the current context.
 >
 >The `callback` will be be called with 3 arguments (`window`, `data`, and `next`).
 >The `next([context], [data])` function must be called at least once
 
-##done
->#####( callback )
+## done
+>##### ( callback )
 >Calls `callback` when parsing has completely finished
 
-##error
->#####( callback( msg ) )
+## error
+>##### ( callback( msg ) )
 >Call `callback` when any error messages are received
 
-##failure/fail
->#####( selector )
+## failure/fail
+>##### ( selector )
 >Discard any nodes that match `selector`
 
-##filter/success
->#####( selector )
+## filter/success
+>##### ( selector )
 >Discard any nodes that do not match `selector`
 
-##find
->#####( selector )
+## find
+>##### ( selector )
 >Find elements based on `selector` anywhere within the current document
 
-##follow
->#####( [selector] )
+## follow
+>##### ( [selector] )
 >Follow URLs found via `selector`. If `selector` isn't provided, `follow` will search the current element text or common URL attributes (href, src, etc).
 >
->####Examples:
+>#### Examples:
 >```javascript
 .follow()
 .follow('@href')
@@ -107,8 +107,8 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 .follow('link[type="application/rss+xml"]@href')
 >```
 
-##get / post
->#####( url , [data] , [opts] )
+## get / post
+>##### ( url , [data] , [opts] )
 >Make an HTTP request
 >
 >**url** - A string containing a URL, which can be relative to the current context.
@@ -119,15 +119,15 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >- - -
 >_Note:_ Query parameter values will be urlencoded by [needle](https://github.com/tomas/needle) so make sure that your parameter values are *not* urlencoded.
 
-##log
->#####( callback( msg ) )
+## log
+>##### ( callback( msg ) )
 >Call `callback` when any log messages are received
 
-##login
->#####( user , pass , [success] , [fail] )
+## login
+>##### ( user , pass , [success] , [fail] )
 >Submit a login form.
 >
->#####Arguments:
+>##### Arguments:
 >_user_ - A string containing a username, email address, etc.
 >
 >_pass_ - A password string
@@ -136,25 +136,25 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >
 >_fail_ (optional) - A selector string determining if the login attempt failed
 >- - -
->######How it works
+>###### How it works
 >`login` finds the first form containing `input[type="password"]` and uses that input as the password field. It will use the preceding `<input>` element as the user field.
 
-##match
->#####( [selector], RegExp )
+## match
+>##### ( [selector], RegExp )
 >Discard any nodes whose contents do not match `RegExp`
 
-##page / paginate
->#####( selector , [limit] )
+## page / paginate
+>##### ( selector , [limit] )
 >Paginate the previous request `limit` times based on `selector`.
 >
->####selector:
+>#### selector:
 >_selector_ (String) - A selector string for either:
 > * an element with the next page URL in its inner text or in an attribute that commonly contains a URL (href, src, etc.)
 > * an element whose `name` and `value` attributes will respectively be added or replaced in the next page query.
 >
 >_selector_ (Object) - An object where each `key` is a query parameter name and each `value` is either a selector string or an increment amount (+1, -1, etc.).
 >
->####limit:
+>#### limit:
 >_limit_ (Number) - Total number of "next page" requests to make.
 >
 >_limit_ (String) - A selector string for an element containing the total number of requests to make.
@@ -171,22 +171,22 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 > ```
 >
 
-##pause / resume / stop
+## pause / resume / stop
 >
 >Pause, resume or stop an osmosis instance.
 
-##parse
->#####( string )
+## parse
+>##### ( string )
 >Parse an HTML or XML string
 >
->#####Arguments:
+>##### Arguments:
 >_string_ - A string or buffer containing the HTML/XML data
 
-##set
->#####( name , selector)
+## set
+>##### ( name , selector)
 >Set `name` to the value of `selector`
 >
->#####( object )
+>##### ( object )
 >Set each `key` to the value of each `val` selector.
 >
 >- - -
@@ -211,36 +211,36 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 });
 >```
 
-##submit
->#####( selector , [data] )
+## submit
+>##### ( selector , [data] )
 >Submit a form
 >
->#####Arguments:
+>##### Arguments:
 >_selector_ - A selector for the `<form>` element or `submit` button.
 >
 >_data_ (optional) - An object where each `key` and `value` represents a form input name and value
 
-##then
->#####( callback( context, data, [next], [done] ) )
+## then
+>##### ( callback( context, data, [next], [done] ) )
 >Calls `callback` with the context of the current element.
 >
->####context:
+>#### context:
 > The `context` argument is the current context at that point in the command chain. If the previous command was `get`, `post`, `follow`, or `parse` then the context will be a Document. If the previous command was `find` then the current context will be one of the Elements that was found.
 >
->####data:
+>#### data:
 >The `data` argument contains values set via `osmosis.set`. This object can be modified in any way.
 >
->####next:
+>#### next:
 >The `next` argument is a function that will call the next command. It takes two arguments: context and data.
 >
->####done:
+>#### done:
 >The `done` argument is a function to call when `then` will no longer call `next`.
 >This is _only_ required if `then` calls `next` **asynchronously** any number of times.
 >
 >Note: If the callback accepts `done` as an argument, it must _always_ call `done`,
 >even if `next` was never called.
 >
->####Functions
+>#### Functions
 >The callback will have these functions bound to its `this` value:
 >
 >* this.**request**(method, url, [data], callback([err], context), [opts])
@@ -248,7 +248,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >* this.**debug**(msg)
 >* this.**error**(msg)
 >
->####Examples:
+>#### Examples:
 >
 >
 >**Example 1:** find every `ul > li` and pass it to the next command
