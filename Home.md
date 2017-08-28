@@ -253,7 +253,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >
 >**Example 1:** find every `ul > li` and pass it to the next command
 >
->```javascript
+```javascript
 osmosis
 ...
 .then(function(context, data, next) {
