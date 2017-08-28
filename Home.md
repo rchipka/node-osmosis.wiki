@@ -97,7 +97,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >Follow URLs found via `selector`. If `selector` isn't provided, `follow` will search the current element text or common URL attributes (href, src, etc).
 >
 >#### Examples:
->```javascript
+```javascript
 .follow()
 .follow('@href')
 .follow('a')
@@ -105,7 +105,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 .follow('span.outlink')
 .follow('input.cloneURL@value')
 .follow('link[type="application/rss+xml"]@href')
->```
+```
 
 ## get / post
 >##### ( url , [data] , [opts] )
@@ -190,7 +190,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >Set each `key` to the value of each `val` selector.
 >
 >- - -
->```javascript
+```javascript
 .set('title') // set 'title' to current element text
 .set('title', 'a.title') // set 'title' to text of 'a.title'
 .set({ 
@@ -209,7 +209,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
         })
     ]
 });
->```
+```
 
 ## submit
 >##### ( selector , [data] )
