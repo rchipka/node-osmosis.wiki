@@ -8,6 +8,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 * [config](#config)
 * [contains](#contains)
 * [data](#data)
+* [debug](#debug)
 * [delay](#delay)
 * [do](#do)
 * [doc](#doc)
@@ -49,7 +50,7 @@ These are all of the "commands" that are available for chaining in an Osmosis in
 >##### ( object )
 >Add or replace each `key` in the data object with a new `val`
 
-##debug
+## debug
 >##### ( callback( msg ) )
 >Call `callback` when any debug messages are received
 
